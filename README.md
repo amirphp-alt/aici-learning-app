@@ -68,6 +68,48 @@ The application uses an Android client connected to a PHP backend through APIs, 
 ALL INDIA COMPUTER INSTITUTE (AICI)  
 Prayagraj, Uttar Pradesh, India
 
+
+## 📱 Application Screenshots
+
+The screenshots below demonstrate key student and administrator workflows in AICI Learning.
+
+> **Privacy note:** These portfolio screenshots have been sanitized to protect student privacy.
+
+### Student Experience
+
+| Student Dashboard | Student Portal |
+|---|---|
+| ![Student Dashboard](screenshots/09-student-dashboard.png) | ![Student Portal](screenshots/08-student-portal-menu.png) |
+
+| Attendance | Fee Management |
+|---|---|
+| ![Attendance](screenshots/06-student-attendance.png) | ![Fee Summary](screenshots/03-fee-summary.png) |
+
+| Online Fee Payment | Payment History |
+|---|---|
+| ![Online Payment](screenshots/01-online-fee-payment.png) | ![Payment History](screenshots/02-payment-history.png) |
+
+| Recorded Classes | Syllabus Library |
+|---|---|
+| ![Recorded Classes](screenshots/07-recorded-classes-library.png) | ![Syllabus](screenshots/05-syllabus-library.png) |
+
+### Administration
+
+| Admin Dashboard | Student Management |
+|---|---|
+| ![Admin Dashboard](screenshots/13-admin-dashboard-top.png) | ![Student Management](screenshots/11-student-management.png) |
+
+| Attendance Management | Notifications |
+|---|---|
+| ![Attendance Management](screenshots/10-attendance-management.png) | ![Notifications](screenshots/12-notifications.png) |
+
+| Recorded Class Details | Admin Modules |
+|---|---|
+| ![Recorded Classes](screenshots/04-recorded-classes-detail.png) | ![Admin Modules](screenshots/14-admin-dashboard-middle.png) |
+
+![Admin Settings](screenshots/15-admin-dashboard-settings.png)
+
+
 Website: https://allindiacomputer.in
 
 ---
